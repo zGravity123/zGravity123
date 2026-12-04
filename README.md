@@ -34,7 +34,7 @@
 
 <span id="about-me"></span>
 <p align="center">
-  <img src="./images/aboutme.png" alt="About Me" width="100%">
+  <img src="./images/aboutme1.png" alt="About Me" width="100%">
 </p>
 
 <table align="center" width="90%" border="0" cellpadding="20">
@@ -58,7 +58,7 @@
 
 <span id="live-status"></span>
 <p align="center">
-  <img src="./images/livestatus.png" alt="Live Status" width="100%">
+  <img src="./images/livestatus1.png" alt="Live Status" width="100%">
 </p>
 
 <p align="center">
